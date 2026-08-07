@@ -2,7 +2,13 @@ tasks = []
 def add_task(title):                                                                                                                                                                                                                                              
     tasks.append({"title": title, "done": False})
     print(f"已添加任务: {title}")                                                                                                                                                                                                                                 
-                                                                                                                                                                                                                                                                
+
+def complete_task(index):                                                                                                                                                                                                                                         
+    if 1 <= index <= len(tasks):                                                                                                                                                                                                                                  
+        tasks[index-1]["done"] = True                                                                                                                                                                                                                             
+        print(f"完成任务: {tasks[index-1]['title']}")                                                                                                                                                                                                             
+    else:                                                                                                                                                                                                                                                         
+        print("无效的任务编号")                                                                                                                                                                                                                                                    
 def list_tasks():                                                                                                                                                                                                                                                 
     if not tasks:                                                                                                                                                                                                                                                 
         print("暂无任务")                                                                                                                                                                                                                                         
@@ -13,5 +19,6 @@ def list_tasks():
                                                                                                                                                                                                                                                                 
 if __name__ == "__main__":                                                                                                                                                                                                                                        
     add_task("学习Git")                                                                                                                                                                                                                                           
-    add_task("写Python代码")                                                                                                                                                                                                                                      
+    add_task("写Python代码")   
+    complete_task(1)                                                                                                                                                                                                                                   
     list_tasks() 
