@@ -8,7 +8,13 @@ def complete_task(index):
         tasks[index-1]["done"] = True                                                                                                                                                                                                                             
         print(f"完成任务: {tasks[index-1]['title']}")                                                                                                                                                                                                             
     else:                                                                                                                                                                                                                                                         
-        print("无效的任务编号")                                                                                                                                                                                                                                                    
+        print("无效的任务编号")  
+def delete_task(index):                                                                                                                                                                                                                                           
+    if 1 <= index <= len(tasks):                                                                                                                                                                                                                                  
+        removed = tasks.pop(index - 1)                                                                                                                                                                                                                            
+        print(f"删除任务: {removed['title']}")                                                                                                                                                                                                                    
+    else:                                                                                                                                                                                                                                                         
+        print("无效的任务编号")                                                                                                                                                                                                                                                  
 def list_tasks():                                                                                                                                                                                                                                                 
     if not tasks:                                                                                                                                                                                                                                                 
         print("暂无任务")                                                                                                                                                                                                                                         
@@ -20,5 +26,6 @@ def list_tasks():
 if __name__ == "__main__":                                                                                                                                                                                                                                        
     add_task("学习Git")                                                                                                                                                                                                                                           
     add_task("写Python代码")   
-    complete_task(1)                                                                                                                                                                                                                                   
+    complete_task(1)   
+    delete_task(2)  # 想删除第二个任务                                                                                                                                                                                                                                
     list_tasks() 
