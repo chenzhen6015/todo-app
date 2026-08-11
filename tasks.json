@@ -1,10 +1,14 @@
 [
   {
-    "title": "学习Git分支",
+    "title": "学习Git",
     "done": true
   },
   {
     "title": "写Python代码",
+    "done": false
+  },
+  {
+    "title": "学习Git分支管理",
     "done": false
   }
 ]
